@@ -1,0 +1,44 @@
+<!doctype html>
+<!-- Imagen de previsualización al compartir el enlace (1200×630, como la de Hotel): el tablero de
+     fondo, el logo con las letras negras y el canto de oro, el lema y la dirección.
+     La exporta a public/og-cover.png scripts/make_og.mjs (que antes fotografía el tablero). -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face { font-family: 'Bungee'; src: url('../public/fonts/bungee-latin.woff2') format('woff2'); }
+  @font-face { font-family: 'Nunito'; src: url('../public/fonts/nunito-latin.woff2') format('woff2'); font-weight: 200 1000; }
+  html, body { margin: 0; }
+  .og { position: relative; width: 1200px; height: 630px; overflow: hidden; background: #0c1626; font-family: 'Nunito', sans-serif; }
+  .board { position: absolute; width: 860px; right: -250px; top: -60px; transform: rotate(-9deg); border-radius: 18px; box-shadow: 0 30px 80px #000a; }
+  /* Oscuro a la izquierda (donde va el texto) y transparente hacia el tablero. */
+  .shade { position: absolute; inset: 0; background: linear-gradient(90deg, #07101ef2 0%, #0a1424e6 42%, #0c162688 66%, #0c162611 100%); }
+  .glow { position: absolute; left: -120px; top: 120px; width: 700px; height: 360px; background: radial-gradient(closest-side, #f2c84b33, transparent); }
+  .text { position: absolute; left: 72px; top: 56px; }
+  h1 { margin: 0; font-family: 'Bungee', sans-serif; font-weight: 400; font-size: 118px; line-height: 0.95; letter-spacing: 0.02em;
+    background: linear-gradient(110deg, transparent 40%, #ffffff55 48%, transparent 56%),
+                linear-gradient(180deg, #6b6b6b 0%, #2a2a2a 22%, #0b0b0b 50%, #000 72%, #1d1a14 100%);
+    -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-stroke: 3.5px #f2c84b;
+    filter: drop-shadow(0 3px 0 #e2a92a) drop-shadow(0 3px 0 #c48a12) drop-shadow(0 3px 0 #8a5d06) drop-shadow(0 10px 14px #000a); }
+  .tag { margin: 22px 0 0; color: #fff; font-weight: 800; font-size: 38px; line-height: 1.25; text-shadow: 0 2px 10px #000c; }
+  .foot { position: absolute; left: 72px; bottom: 34px; }
+  .domain { margin: 0; font-family: 'Bungee', sans-serif; font-size: 32px; color: #ffcf33; letter-spacing: 0.02em; text-shadow: 0 2px 0 #8a5d06, 0 4px 12px #000a; }
+  .sub { margin: 4px 0 0; color: #e8eef7; font-size: 28px; font-weight: 600; text-shadow: 0 2px 8px #000c; }
+</style>
+</head>
+<body>
+<div class="og" id="og">
+  <img class="board" src="../banner/og-board.png" alt="">
+  <div class="shade"></div>
+  <div class="glow"></div>
+  <div class="text">
+    <h1>BLACK<br>GOLD</h1>
+    <p class="tag">Buy oil countries, drill wells…<br>and bankrupt your rivals.</p>
+  </div>
+  <div class="foot">
+    <p class="domain">blackgold-boardgame.net</p>
+    <p class="sub">Free online board game · 2–6 players</p>
+  </div>
+</div>
+</body>
+</html>

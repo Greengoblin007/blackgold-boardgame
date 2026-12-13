@@ -1,0 +1,68 @@
+<!doctype html>
+<!-- Banner de Oro Negro (234×60), como el de Hotel pero con colores alegres: cielo turquesa,
+     sol y un pozo cabeceando; el logo, la dirección con las letras negras
+     y el canto de oro del juego, y el botón JUGAR. Lo exporta a PNG scripts/make_banner.mjs. -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face { font-family: 'Bungee'; src: url('../public/fonts/bungee-latin.woff2') format('woff2'); }
+  @font-face { font-family: 'Nunito'; src: url('../public/fonts/nunito-latin.woff2') format('woff2'); font-weight: 200 1000; }
+  html, body { margin: 0; background: transparent; }
+  .banner {
+    position: relative; width: 234px; height: 60px; overflow: hidden; border-radius: 6px; box-sizing: border-box;
+    font-family: 'Nunito', sans-serif;
+    /* Cielo de mañana: turquesa arriba, verde agua abajo, con el sol a la derecha. */
+    background:
+      radial-gradient(circle at 74% 18%, #fff6c2 0 7px, #ffe27a 8px, #ffe27a00 26px),
+      linear-gradient(160deg, #4cc9f0 0%, #48d6d2 48%, #8ee6a8 100%);
+    border: 1px solid #1f8fae;
+  }
+  /* Colinas suaves abajo, con el pozo encima. */
+  .hill { position: absolute; left: -10px; right: -10px; bottom: -14px; height: 26px; border-radius: 50%;
+    background: linear-gradient(180deg, #ffd86b, #f2b53a); opacity: 0.9; }
+  .hill.b { left: 90px; right: -40px; bottom: -16px; height: 30px; background: linear-gradient(180deg, #ffc35c, #ef9d2e); }
+  .pump { position: absolute; right: 76px; bottom: 1px; width: 21px; height: 21px; opacity: 0.95; }
+  .logo {
+    position: absolute; left: 9px; top: 11px; margin: 0; font-family: 'Bungee', sans-serif; font-weight: 400;
+    font-size: 22px; line-height: 1; letter-spacing: 0.03em; white-space: nowrap;
+    background: linear-gradient(110deg, transparent 38%, #ffffff66 46%, transparent 54%),
+                linear-gradient(180deg, #6b6b6b 0%, #2a2a2a 22%, #0b0b0b 50%, #000 72%, #1d1a14 100%);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+    -webkit-text-stroke: 0.7px #f2c84b;
+    filter: drop-shadow(0 0.6px 0 #e2a92a) drop-shadow(0 0.6px 0 #c48a12) drop-shadow(0 0.6px 0 #8a5d06) drop-shadow(0 1.5px 1.2px #0005);
+  }
+  .tag { position: absolute; left: 10px; bottom: 7px; margin: 0; font-weight: 900; font-size: 9.5px; color: #183a5a; letter-spacing: 0;
+    text-shadow: 0 1px 0 #ffffffaa; }
+  .play {
+    position: absolute; right: 7px; top: 50%; transform: translateY(-50%); display: flex; align-items: center; gap: 4px;
+    padding: 0 10px; height: 26px; border-radius: 999px; font-family: 'Bungee', sans-serif; font-size: 11.5px; letter-spacing: 0.04em;
+    color: #3d1500; background: linear-gradient(180deg, #ffe680 0%, #ffc531 55%, #f59f1a 100%);
+    box-shadow: 0 2px 0 #c46d07, 0 4px 8px #0b4a6a55, inset 0 1px 0 #fff8; border: 1px solid #d98a0e;
+  }
+  .play svg { width: 8px; height: 9px; }
+</style>
+</head>
+<body>
+<div class="banner" id="banner">
+  <div class="hill"></div>
+  <div class="hill b"></div>
+  <!-- El pozo del juego (el balancín de bombeo). -->
+  <svg class="pump" viewBox="0 0 20 20" aria-hidden="true">
+    <path d="M0.8 17.2 H19.2 L18.2 19.4 H1.8 Z" fill="#7a5a2a" />
+    <rect x="2.2" y="14.6" width="2.6" height="2.8" rx="0.4" fill="#2c2620" />
+    <path d="M3.5 7.6 V14.8" stroke="#1f1a15" stroke-width="0.9" />
+    <path d="M7.4 17.2 L10.2 6.6 L13 17.2" fill="none" stroke="#3b3b40" stroke-width="1.6" stroke-linejoin="round" />
+    <path d="M8.4 13.2 H12" stroke="#3b3b40" stroke-width="1" />
+    <circle cx="15.6" cy="14.4" r="2.6" fill="#55555c" stroke="#26262a" stroke-width="0.6" />
+    <path d="M16.4 8.4 L15.6 14.4" stroke="#26262a" stroke-width="1" />
+    <path d="M5.2 6.2 L17.6 8.2 L17.4 9.6 L5 7.6 Z" fill="#f2b705" stroke="#8a6200" stroke-width="0.5" stroke-linejoin="round" />
+    <path d="M5.4 5.2 Q2.2 5.2 2.6 8.6 L3.9 8.8 Q3.6 6.6 5.6 6.6 Z" fill="#f2b705" stroke="#8a6200" stroke-width="0.5" stroke-linejoin="round" />
+    <circle cx="10.2" cy="7.1" r="0.9" fill="#26262a" />
+  </svg>
+  <h1 class="logo">ORO NEGRO</h1>
+  <p class="tag">blackgold-boardgame.net</p>
+  <div class="play">JUGAR <svg viewBox="0 0 8 9"><path d="M0 0 L8 4.5 L0 9 Z" fill="#3d1500"/></svg></div>
+</div>
+</body>
+</html>

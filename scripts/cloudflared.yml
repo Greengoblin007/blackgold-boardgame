@@ -1,0 +1,4 @@
+# Túnel de Oro Negro (blackgold-boardgame.net): las rutas se configuran en el panel de Cloudflare
+# («Public hostnames» del túnel). Este archivo vacío evita que cloudflared lea ~/.cloudflared/config.yml,
+# que puede ser de otro túnel de la misma máquina.
+{}

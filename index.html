@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Black Gold</title>
+    <meta name="description" content="Buy oil countries, drill wells and bankrupt your rivals. A free online board game for 2–6 players or against the AI, in your browser. No sign-up." />
+    <link rel="canonical" href="https://blackgold-boardgame.net/" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#0f0c08" />
+    <!-- Previsualización al compartir el enlace (WhatsApp, Discord, Reddit…), como en Hotel. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Black Gold" />
+    <meta property="og:title" content="Black Gold · free online board game" />
+    <meta property="og:description" content="Buy oil countries, drill wells… and bankrupt your rivals. Free, in your browser, 2–6 players or vs the AI." />
+    <meta property="og:url" content="https://blackgold-boardgame.net/" />
+    <meta property="og:image" content="https://blackgold-boardgame.net/og-cover.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Black Gold — an online board game about oil" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Black Gold · free online board game" />
+    <meta name="twitter:description" content="Buy oil countries, drill wells… and bankrupt your rivals. Free, in your browser, 2–6 players or vs the AI." />
+    <meta name="twitter:image" content="https://blackgold-boardgame.net/og-cover.png" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <!-- Prueba de origen de Chrome «HTML-in-Canvas» (hasta el 2-3-2027, con subdominios), para
+         «Pantalla: CRT». Sin ella, Chrome no tiene drawElementImage y la opción no sale. -->
+    <meta http-equiv="origin-trial" content="Ami1t08QhlOwdq6IyRPBE5ii586VLLpygimPdRCuuwv9UJUZ6lK4aU1FrtpRTEuYdH2YOg70UHdtV0UEYD+ZdQwAAABweyJvcmlnaW4iOiJodHRwczovL2JsYWNrZ29sZC1ib2FyZGdhbWUubmV0OjQ0MyIsImZlYXR1cmUiOiJIVE1MSW5DYW52YXMiLCJleHBpcnkiOjE4MDM5NDU2MDAsImlzU3ViZG9tYWluIjp0cnVlfQ==" />
+  </head>
+  <body>
+    <!-- #overlays: sellos, tarjetas, menús y ventanas que van por encima del juego (createPortal).
+         Los dos, dentro de #app: con «Pantalla: CRT», #app entero se mete en el lienzo del shader. -->
+    <div id="app"><div id="root"></div><div id="overlays"></div></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
