@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const svg = readFileSync(join(root, 'public/favicon.svg'), 'utf8');
-const browser = await chromium.launch();
+const browser = await chromium.launch({ channel: 'chrome' });
 // (El de iPhone, cuadrado: el sistema ya le redondea las esquinas.)
 for (const [name, size, square] of [['favicon-32.png', 32, false], ['apple-touch-icon.png', 180, true]]) {
   const page = await browser.newPage({ viewport: { width: size, height: size } });

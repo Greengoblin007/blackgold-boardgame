@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <!-- Oro Negro: una gota de petróleo con el canto de oro, sobre el cielo turquesa del banner. -->
+  <!-- Oro Negro: una gota de crudo sobre oro, con la paleta de la web (src/index.css). -->
   <defs>
-    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4cc9f0"/><stop offset="0.5" stop-color="#48d6d2"/><stop offset="1" stop-color="#8ee6a8"/></linearGradient>
-    <linearGradient id="oil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a5a5a"/><stop offset="0.3" stop-color="#1e1e1e"/><stop offset="0.7" stop-color="#000"/><stop offset="1" stop-color="#1d1a14"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe08a"/><stop offset="0.45" stop-color="#f2c84b"/><stop offset="1" stop-color="#c48a12"/></linearGradient>
+    <linearGradient id="oil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3126"/><stop offset="0.4" stop-color="#17130d"/><stop offset="1" stop-color="#0f0c08"/></linearGradient>
   </defs>
-  <rect width="64" height="64" rx="14" fill="url(#sky)"/>
-  <path d="M32 5 C32 5 12 29 12 41 A20 20 0 0 0 52 41 C52 29 32 5 32 5 Z" fill="#8a5d06" transform="translate(0 2)"/>
-  <path d="M32 5 C32 5 12 29 12 41 A20 20 0 0 0 52 41 C52 29 32 5 32 5 Z" fill="url(#oil)" stroke="#f2c84b" stroke-width="3" stroke-linejoin="round"/>
-  <ellipse cx="23.5" cy="40" rx="3.6" ry="7" fill="#fff" opacity="0.45" transform="rotate(18 23.5 40)"/>
+  <rect width="64" height="64" rx="14" fill="url(#gold)"/>
+  <path d="M32 6 C32 6 12 29 12 40 A20 20 0 0 0 52 40 C52 29 32 6 32 6 Z" fill="#fff3cc" opacity="0.7" transform="translate(0 2)"/>
+  <path d="M32 6 C32 6 12 29 12 40 A20 20 0 0 0 52 40 C52 29 32 6 32 6 Z" fill="url(#oil)"/>
+  <ellipse cx="22.5" cy="40" rx="3.8" ry="7.4" fill="#ffe08a" opacity="0.85" transform="rotate(18 22.5 40)"/>
 </svg>
